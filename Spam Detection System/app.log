@@ -1,0 +1,101 @@
+2025-05-21 04:58:50,247 -  * Debugger is active!
+2025-05-21 04:58:50,250 -  * Debugger PIN: 715-093-908
+2025-05-21 04:58:50,259 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 04:58:50,260 - [33mPress CTRL+C to quit[0m
+2025-05-21 04:58:50,261 -  * Restarting with stat
+2025-05-21 04:58:51,849 -  * Debugger is active!
+2025-05-21 04:58:51,852 -  * Debugger PIN: 715-093-908
+2025-05-21 04:59:10,111 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 04:59:10,111 - [33mPress CTRL+C to quit[0m
+2025-05-21 04:59:10,112 -  * Restarting with stat
+2025-05-21 04:59:11,635 -  * Debugger is active!
+2025-05-21 04:59:11,638 -  * Debugger PIN: 715-093-908
+2025-05-21 04:59:50,471 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 04:59:50,471 - [33mPress CTRL+C to quit[0m
+2025-05-21 04:59:50,473 -  * Restarting with stat
+2025-05-21 04:59:51,968 -  * Debugger is active!
+2025-05-21 04:59:51,971 -  * Debugger PIN: 715-093-908
+2025-05-21 05:00:47,026 -  * Detected change in 'C:\\Users\\acer\\OneDrive\\Desktop\\Spam Detection System\\Spam Detection System\\app.py', reloading
+2025-05-21 05:00:47,737 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:00:47,737 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:00:47,739 -  * Restarting with stat
+2025-05-21 05:00:48,816 -  * Debugger is active!
+2025-05-21 05:00:48,819 -  * Debugger PIN: 715-093-908
+2025-05-21 05:00:49,319 -  * Debugger is active!
+2025-05-21 05:00:49,322 -  * Debugger PIN: 715-093-908
+2025-05-21 05:01:24,658 -  * Detected change in 'C:\\Users\\acer\\OneDrive\\Desktop\\Spam Detection System\\Spam Detection System\\app.py', reloading
+2025-05-21 05:03:56,355 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:03:56,355 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:03:56,357 -  * Restarting with stat
+2025-05-21 05:03:57,340 -  * Debugger is active!
+2025-05-21 05:03:57,344 -  * Debugger PIN: 715-093-908
+2025-05-21 05:03:57,889 -  * Debugger is active!
+2025-05-21 05:03:57,892 -  * Debugger PIN: 715-093-908
+2025-05-21 05:06:35,759 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:06:35,759 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:06:35,760 -  * Restarting with stat
+2025-05-21 05:06:37,286 -  * Debugger is active!
+2025-05-21 05:06:37,290 -  * Debugger PIN: 715-093-908
+2025-05-21 05:07:16,066 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:07:16,066 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:07:16,068 -  * Restarting with stat
+2025-05-21 05:07:17,589 -  * Debugger is active!
+2025-05-21 05:07:17,593 -  * Debugger PIN: 715-093-908
+2025-05-21 05:08:11,791 -  * Detected change in 'C:\\Users\\acer\\OneDrive\\Desktop\\Spam Detection System\\Spam Detection System\\app.py', reloading
+2025-05-21 05:08:12,347 -  * Detected change in 'C:\\Users\\acer\\OneDrive\\Desktop\\Spam Detection System\\Spam Detection System\\app.py', reloading
+2025-05-21 05:08:12,561 -  * Restarting with stat
+2025-05-21 05:08:13,486 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:08:13,486 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:08:13,489 -  * Restarting with stat
+2025-05-21 05:08:14,608 -  * Debugger is active!
+2025-05-21 05:08:14,612 -  * Debugger PIN: 715-093-908
+2025-05-21 05:08:15,323 -  * Debugger is active!
+2025-05-21 05:08:15,326 -  * Debugger PIN: 715-093-908
+2025-05-21 05:09:09,902 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:09:09,902 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:09:09,903 -  * Restarting with stat
+2025-05-21 05:09:11,420 -  * Debugger is active!
+2025-05-21 05:09:11,422 -  * Debugger PIN: 715-093-908
+2025-05-21 05:10:14,744 -  * Detected change in 'C:\\Users\\acer\\OneDrive\\Desktop\\Spam Detection System\\Spam Detection System\\app.py', reloading
+2025-05-21 05:10:14,939 -  * Restarting with stat
+2025-05-21 05:10:16,375 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:10:16,375 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:10:16,377 -  * Restarting with stat
+2025-05-21 05:10:16,711 -  * Debugger is active!
+2025-05-21 05:10:16,714 -  * Debugger PIN: 715-093-908
+2025-05-21 05:10:17,877 -  * Debugger is active!
+2025-05-21 05:10:17,881 -  * Debugger PIN: 715-093-908
+2025-05-21 05:11:04,009 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:11:04,009 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:11:04,012 -  * Restarting with stat
+2025-05-21 05:11:05,512 -  * Debugger is active!
+2025-05-21 05:11:05,514 -  * Debugger PIN: 715-093-908
+2025-05-21 05:17:15,800 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:17:15,800 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:17:15,802 -  * Restarting with stat
+2025-05-21 05:17:17,369 -  * Debugger is active!
+2025-05-21 05:17:17,372 -  * Debugger PIN: 715-093-908
+2025-05-21 05:19:14,431 -  * Detected change in 'C:\\Users\\acer\\OneDrive\\Desktop\\Spam Detection System\\Spam Detection System\\app.py', reloading
+2025-05-21 05:19:14,634 -  * Restarting with stat
+2025-05-21 05:19:16,201 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-21 05:19:16,201 - [33mPress CTRL+C to quit[0m
+2025-05-21 05:19:16,202 -  * Restarting with stat
+2025-05-21 05:19:16,417 -  * Debugger is active!
+2025-05-21 05:19:16,420 -  * Debugger PIN: 715-093-908
+2025-05-21 05:19:17,753 -  * Debugger is active!
+2025-05-21 05:19:17,756 -  * Debugger PIN: 715-093-908
+2025-05-21 05:21:01,422 -  * Detected change in 'C:\\Users\\acer\\OneDrive\\Desktop\\Spam Detection System\\Spam Detection System\\app.py', reloading
+2025-05-21 05:21:01,602 -  * Restarting with stat
